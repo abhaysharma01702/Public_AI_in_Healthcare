@@ -17,7 +17,7 @@ RUNS = {"NC DenseNet121": "nuclear_cataract_grade",
         "SUSTech VisionFM frozen": "sustech_sysu_category_visionfm"}
 D = ["defocus_blur", "motion_blur", "overexposure", "underexposure", "uneven_illumination", "haze", "glare",
      "occlusion", "noise"]
-SUBSETS = (["clean", "degraded", "degraded_no_occlusion"] + [f"defect={d}" for d in D]
+SUBSETS = (["clean", "clean_screened", "clean_flagged", "degraded", "degraded_no_occlusion"] + [f"defect={d}" for d in D]
            + [f"strength={s}" for s in ["0.2", "0.4", "0.6", "0.8", "1"]])
 
 
